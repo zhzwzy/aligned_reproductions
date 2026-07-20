@@ -1,0 +1,12 @@
+{
+  "method": "anatomic",
+  "paper": "Chen et al., Cephalometric Landmark Detection by Attentive Feature Pyramid Fusion and Regression-Voting, MICCAI 2019",
+  "optimizer": "Adadelta",
+  "lr": 1.0,
+  "epochs": 400,
+  "batch_size": 1,
+  "num_workers": 0,
+  "R1": 41.0,
+  "R2": 41.0,
+  "eval_interval": 1
+}

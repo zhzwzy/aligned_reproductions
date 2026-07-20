@@ -1,0 +1,7 @@
+# Aligned baseline reproductions — dependencies
+# Tested with Python 3.9+; install a torch build matching your CUDA setup.
+torch>=1.12
+torchvision>=0.13
+numpy>=1.21
+pandas>=1.3
+opencv-python>=4.5

@@ -1,0 +1,9 @@
+# run outputs / caches — do not commit
+results/
+logs/
+data/images/
+*.pth
+*.npy
+__pycache__/
+*.pyc
+.DS_Store

@@ -1,0 +1,22 @@
+{
+  "method": "lu_patch_gcn",
+  "paper": "Lu et al., Landmark Localization ... Multiscale Image Patch-Based GCN, IEEE JBHI 2022",
+  "note": "NOT data-aligned to 800x640 (patch-based, full resolution). See methods/lu_patch_gcn/README.md.",
+  "epochs": 100,
+  "batch_size": 2,
+  "num_workers": 0,
+  "num_landmarks": 19,
+  "learning_rate": 1e-4,
+  "decay_step": 30,
+  "decay_gamma": 0.5,
+  "levels": 6,
+  "patch_size": 64,
+  "pyramid_sigma": 0.75,
+  "train_iterations": 10,
+  "test_iterations": 3,
+  "aug_rot_deg": 15.0,
+  "aug_scale": [0.95, 1.05],
+  "padded_size": [2432, 1920],
+  "norm_mean": 1.4255656,
+  "norm_std": 0.8835338
+}

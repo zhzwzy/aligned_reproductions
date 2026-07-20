@@ -1,0 +1,17 @@
+{
+  "method": "nfdp",
+  "paper": "Huang et al., Landmark Localization with Generative Distribution Prior (NFDP), IEEE TMI 2024",
+  "epochs": 300,
+  "batch_size": 8,
+  "num_workers": 0,
+  "lr": 4e-4,
+  "milestones": [200],
+  "lr_gamma": 0.1,
+  "resnet_type": 18,
+  "num_fc_filters": [-1],
+  "hidden_list": -1,
+  "residual": true,
+  "image_size": [512, 512],
+  "heatmap_size": [128, 128],
+  "eval_interval": 1
+}
